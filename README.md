@@ -9,6 +9,16 @@ Turn a university timetable into a mobile web app: open it and you immediately s
 
 ![icon](template/icon-512.png)
 
+## 页面截图 / Screenshots
+
+| 今天（下节课倒计时） | 整周课表 |
+|---|---|
+| <img src="screenshots/screenshot-today.png" width="280" alt="今天页"> | <img src="screenshots/screenshot-week.png" width="280" alt="整周课表"> |
+
+| 考试 | 我的 |
+|---|---|
+| <img src="screenshots/screenshot-exams.png" width="280" alt="考试页"> | <img src="screenshots/screenshot-me.png" width="280" alt="我的页"> |
+
 ## 功能 / Features
 
 - **下节课倒计时（状态机）** — 上课时倒计时到下课（带进度条），课间倒计时到下一节，今天没课直接倒计时到最近的下一节，哪怕隔几天；每秒刷新。假期显示开学倒计时。
@@ -48,6 +58,7 @@ kuaixiake-skill/
 ├── SKILL.md        # 给 AI 的完整工作流与硬规矩
 ├── DATA_GUIDE.md   # 数据区字段说明与新增班级组的方法
 ├── README.md       # 本文件
+├── screenshots/    # 页面截图（高清）
 └── template/       # 成品模板，7 个文件原样部署
     ├── index.html
     ├── sw.js

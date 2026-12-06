@@ -13,11 +13,11 @@ Turn a university timetable into a mobile web app: open it and you immediately s
 
 | 今天（下节课倒计时） | 整周课表 |
 |---|---|
-| <img src="screenshots/screenshot-today.png" width="280" alt="今天页"> | <img src="screenshots/screenshot-week.png" width="280" alt="整周课表"> |
+| <img src="screenshots/screenshot-today.jpg" width="280" alt="今天页"> | <img src="screenshots/screenshot-week.jpg" width="280" alt="整周课表"> |
 
 | 考试 | 我的 |
 |---|---|
-| <img src="screenshots/screenshot-exams.png" width="280" alt="考试页"> | <img src="screenshots/screenshot-me.png" width="280" alt="我的页"> |
+| <img src="screenshots/screenshot-exams.jpg" width="280" alt="考试页"> | <img src="screenshots/screenshot-me.jpg" width="280" alt="我的页"> |
 
 ## 功能 / Features
 
